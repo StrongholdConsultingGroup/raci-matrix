@@ -42,3 +42,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First release. |
+| 1.0 fix | December 2026 | Fixed: the line above each new phase on the matrix now draws. |
