@@ -1,5 +1,7 @@
 # RACI Matrix
 
+**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Show who does what on a project, so nothing falls through the cracks and every deliverable has exactly one person who signs it off.
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, licensed under CC BY 4.0.
@@ -43,3 +45,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 |---|---|---|
 | 1.0 | December 2026 | First release. |
 | 1.0 fix | December 2026 | Fixed: the line above each new phase on the matrix now draws. |
+
+| 1.1 | 2026-12-17 | The line above each new phase now draws. New VERSION section on the ReadMe. |
